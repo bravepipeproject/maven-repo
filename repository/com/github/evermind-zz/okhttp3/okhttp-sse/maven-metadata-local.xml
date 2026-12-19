@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.github.evermind-zz.okhttp3</groupId>
+  <artifactId>okhttp-sse</artifactId>
+  <versioning>
+    <release>3.12.13.1-unofficial</release>
+    <versions>
+      <version>3.12.13.1-unofficial</version>
+    </versions>
+    <lastUpdated>20261219162721</lastUpdated>
+  </versioning>
+</metadata>
