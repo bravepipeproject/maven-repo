@@ -1,0 +1,185 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.bravepipeproject",
+    "module": "extractor",
+    "version": "v0.27.2-2.3.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.wire",
+          "module": "wire-runtime",
+          "version": {
+            "requires": "5.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "extractor-v0.27.2-2.3.8.jar",
+          "url": "extractor-v0.27.2-2.3.8.jar",
+          "size": 1140659,
+          "sha512": "d202324e0acbaeba552c6f99c6bc151febbeabdc00cd77003aadc4d2b7f0924330259cbecd51779b46f2bb33a649f2907214f16908ca128dd6bdd85e31062636",
+          "sha256": "6f5339222321e3e4b0631c39d5198eaecf446a83ba2aa0374fae7936a3dee70d",
+          "sha1": "0be418c1858cc3bce1b755ded22446e2fc5855c6",
+          "md5": "7a08c9b6d104f1b3fb57c40c269f83db"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.TeamNewPipe",
+          "module": "nanojson",
+          "version": {
+            "requires": "e9d656ddb49a412a5a0a5d5ef20ca7ef09549996"
+          }
+        },
+        {
+          "group": "org.jsoup",
+          "module": "jsoup",
+          "version": {
+            "requires": "1.24.1"
+          }
+        },
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.2"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.37.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino-engine",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "com.github.evermind-zz",
+          "module": "hlsdownloader",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.wire",
+          "module": "wire-runtime",
+          "version": {
+            "requires": "5.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "extractor-v0.27.2-2.3.8.jar",
+          "url": "extractor-v0.27.2-2.3.8.jar",
+          "size": 1140659,
+          "sha512": "d202324e0acbaeba552c6f99c6bc151febbeabdc00cd77003aadc4d2b7f0924330259cbecd51779b46f2bb33a649f2907214f16908ca128dd6bdd85e31062636",
+          "sha256": "6f5339222321e3e4b0631c39d5198eaecf446a83ba2aa0374fae7936a3dee70d",
+          "sha1": "0be418c1858cc3bce1b755ded22446e2fc5855c6",
+          "md5": "7a08c9b6d104f1b3fb57c40c269f83db"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extractor-v0.27.2-2.3.8-sources.jar",
+          "url": "extractor-v0.27.2-2.3.8-sources.jar",
+          "size": 652326,
+          "sha512": "05482c1be447bd4d7ece18b838e571991cbd6b92f16be233432ab417d7b4adde31801180399b5394b4acf929bb464925ffb4596aeb9b276111bc4e0c597afbd2",
+          "sha256": "af12a8b772064f4b1f1c6aa89c98c000d95cd93f578cf444ac4b6f28a6cbd38c",
+          "sha1": "3f541a22ad5acc814cdd77bf4f82b6dba353faa9",
+          "md5": "070a68faac1b1b2d94588aee88c1047c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extractor-v0.27.2-2.3.8-javadoc.jar",
+          "url": "extractor-v0.27.2-2.3.8-javadoc.jar",
+          "size": 2089181,
+          "sha512": "43529a197304f3ad2c3a84104bf0a091d269dc88ee10642cf625d4de6818071b4e8956ea6fa40383041fd2242b3dadba976082bc7409cee08adcf200fe43786f",
+          "sha256": "8665ddbcaba241b1d8ed9f200891f98f5e952e4ba650a60b0fb47f1ef684ef4b",
+          "sha1": "84b6016d0af39d2ccaada508d2922b23df04430f",
+          "md5": "603c2d8f5ab33484bf6f7dadc0430ddf"
+        }
+      ]
+    }
+  ]
+}
